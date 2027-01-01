@@ -256,6 +256,7 @@ setup-monitoring:
 		-f prom-values.yaml
 	@echo ""
 	kubectl apply -f manifests/chaos-exporter/
+	kubectl apply -f manifests/grafana/
 	@echo ""
 	@echo "✓ インストールが完了しました"
 	@echo "Operator / Grafana / Alertmanager / Exporterの起動を待っています (タイムアウト: 15分)..."
