@@ -160,6 +160,13 @@ make stop-port-forward-monitoring   # ポートフォワード停止
 make get-grafana-password           # Grafana Admin パスワードを確認
 ```
 
+### Grafanaダッシュボード
+
+chaos-exporterのメトリクスを可視化するダッシュボードを用意しています。
+Grafanaの「Dashboards」→「New」→「Import」から、`manifests/chaos-exporter/chaos-exporter-dashboard.json`をアップロードしてください。
+CPU使用率、メモリ使用量、ディスクI/O、HTTPリクエスト数、ネットワーク送受信量の6パネルで、chaos-exporterの障害シナリオを追えます。
+HTTPリクエスト数はステータスコード別に表示するので、ネットワーク飽和フェーズの500エラーの急増が見えます。
+
 ### Slack 通知の設定
 
 ```bash
