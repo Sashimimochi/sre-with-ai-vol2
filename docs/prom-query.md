@@ -12,9 +12,9 @@ sum(max by (cluster, namespace, pod, container)(container_memory_working_set_byt
 
 chaos-exporter特有のメトリクス
 
-- 'cpu_usage_percent', 'CPU usage percentage'
-- 'memory_usage_bytes', 'Memory usage in bytes'
-- 'disk_io_ops', 'Disk I/O operations per second'
+- 'simulated_cpu_usage_percent', 'Simulated CPU usage percentage'
+- 'simulated_memory_usage_bytes', 'Simulated Memory usage in bytes'
+- 'simulated_disk_io_ops', 'Simulated Disk I/O operations per second'
 - 'http_requests_total', 'Total HTTP requests'
-- 'network_transmit_bytes_total', 'network transmit bytes'
-- 'network_receive_bytes_total', 'network receive bytes'
+- 'simulated_network_transmit_bytes_total', 'Simulated network transmit bytes'
+- 'simulated_network_receive_bytes_total', 'Simulated network receive bytes'
