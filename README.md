@@ -163,7 +163,8 @@ make get-grafana-password           # Grafana Admin パスワードを確認
 ### Grafanaダッシュボード
 
 chaos-exporterのメトリクスを可視化するダッシュボードを用意しています。
-Grafanaの「Dashboards」→「New」→「Import」から、`manifests/chaos-exporter/chaos-exporter-dashboard.json`をアップロードしてください。
+`make setup-monitoring`で一緒に適用され、Grafanaの起動時に自動で読み込まれます。
+ダッシュボードの定義は`manifests/grafana/dashboards/chaos-exporter-dashboard.yaml`にあります。
 CPU使用率、メモリ使用量、ディスクI/O、HTTPリクエスト数、ネットワーク送受信量の6パネルで、chaos-exporterの障害シナリオを追えます。
 HTTPリクエスト数はステータスコード別に表示するので、ネットワーク飽和フェーズの500エラーの急増が見えます。
 

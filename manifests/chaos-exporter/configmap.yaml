@@ -10,14 +10,14 @@ data:
     from prometheus_client import start_http_server, Gauge, Counter
 
     # 既存のメトリクス
-    CPU_USAGE = Gauge('cpu_usage_percent', 'CPU usage percentage')
-    MEMORY_USAGE = Gauge('memory_usage_bytes', 'Memory usage in bytes')
-    DISK_IO = Gauge('disk_io_ops', 'Disk I/O operations per second')
+    CPU_USAGE = Gauge('simulated_cpu_usage_percent', 'Simulated CPU usage percentage')
+    MEMORY_USAGE = Gauge('simulated_memory_usage_bytes', 'Simulated Memory usage in bytes')
+    DISK_IO = Gauge('simulated_disk_io_ops', 'Simulated Disk I/O operations per second')
 
     # 新規追加：HTTPリクエスト（ステータスコード別）とネットワーク帯域
     HTTP_REQUESTS = Counter('http_requests_total', 'Total HTTP requests', ['status', 'method', 'path'])
-    NET_TX = Counter('network_transmit_bytes_total', 'network transmit bytes')
-    NET_RX = Counter('network_receive_bytes_total', 'network receive bytes')
+    NET_TX = Counter('simulated_network_transmit_bytes_total', 'Simulated network transmit bytes')
+    NET_RX = Counter('simulated_network_receive_bytes_total', 'Simulated network receive bytes')
 
     def simulate_behavior():
         step = 0
